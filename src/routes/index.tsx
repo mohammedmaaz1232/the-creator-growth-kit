@@ -64,13 +64,13 @@ function Index() {
       <SiteHeader onBuy={openCheckout} />
       <main>
         <Hero onBuy={openCheckout} />
+        <BuySection onBuy={openCheckout} />
         <Intro />
         <Chapters />
         <SamplePages />
         <Framework />
         <ContentPlan />
         <Audience />
-        <BuySection onBuy={openCheckout} />
         <About />
         <Faq />
         <FinalCta onBuy={openCheckout} />
