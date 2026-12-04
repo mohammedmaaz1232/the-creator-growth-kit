@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Product name, price and payment provider live only in `src/lib/product.ts`; UI reads them from there. Why: one place to change price or connect a provider.
+- Checkout stays in demo mode while `PAYMENT_PROVIDER` is "demo"; a real provider must start and verify payment in a server function before an order is shown as paid. Why: never claim a payment that did not happen.
+- Page sections live in `src/components/site/`; colours come from the brand tokens in `src/styles.css` (no raw colour classes). Why: keeps the blush/burgundy identity consistent.
+- Sample workbook pages are drawn in code with container-query units (`cqw`), not images. Why: text stays sharp from thumbnail to lightbox.

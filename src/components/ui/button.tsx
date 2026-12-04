@@ -16,12 +16,19 @@ const buttonVariants = cva(
         secondary: "bg-secondary text-secondary-foreground shadow-sm hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
+        brand:
+          "rounded-full bg-primary text-primary-foreground uppercase tracking-[0.16em] text-xs font-semibold shadow-soft hover:bg-wine focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
+        brandOutline:
+          "rounded-full border border-burgundy/40 bg-transparent text-wine uppercase tracking-[0.16em] text-xs font-semibold hover:bg-pale-pink focus-visible:ring-2 focus-visible:ring-ring",
+        brandLight:
+          "rounded-full bg-ivory text-wine uppercase tracking-[0.16em] text-xs font-semibold shadow-soft hover:bg-blush focus-visible:ring-2 focus-visible:ring-ivory focus-visible:ring-offset-2 focus-visible:ring-offset-burgundy",
       },
       size: {
         default: "h-9 px-4 py-2",
         sm: "h-8 rounded-md px-3 text-xs",
         lg: "h-10 rounded-md px-8",
         icon: "h-9 w-9",
+        xl: "h-12 px-7",
       },
     },
     defaultVariants: {
