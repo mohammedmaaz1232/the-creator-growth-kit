@@ -205,7 +205,7 @@ export function SamplePages() {
     setActive((i) => (i === null ? i : (i + delta + PAGES.length) % PAGES.length));
 
   return (
-    <section id="samples" className="bg-blush py-20 sm:py-28">
+    <section id="samples" className="bg-petal py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="mx-auto max-w-2xl text-center">
           <p className="eyebrow">Sample Pages</p>

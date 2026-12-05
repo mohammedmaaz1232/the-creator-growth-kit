@@ -57,10 +57,10 @@ export function Hero({ onBuy }: BuyProps) {
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 py-14 sm:px-8 sm:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:py-24">
         <div>
           <p className="eyebrow">The Creator Growth Collection</p>
-          <h1 className="display mt-5 text-[2.75rem] text-balance sm:text-6xl lg:text-[4.25rem]">
+          <h2 className="display mt-5 text-[2.75rem] text-balance sm:text-6xl lg:text-[4.25rem]">
             Create Better Content.{" "}
             <span className="italic text-burgundy">Grow Your Audience.</span> Build With Purpose.
-          </h1>
+          </h2>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-foreground/85 sm:text-lg">
             A practical Instagram growth workbook designed to help content creators develop stronger
             content ideas, experiment with Trial Reels, write engaging hooks and build a consistent
@@ -144,7 +144,7 @@ const PILLARS: { n: string; title: string; text: string; icon: LucideIcon }[] = 
 
 export function Intro() {
   return (
-    <section className="bg-ivory py-20 sm:py-28">
+    <section className="bg-paper py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
           eyebrow="What You Will Achieve"
@@ -217,7 +217,7 @@ const CHAPTERS: { title: string; text: string; icon: LucideIcon }[] = [
 
 export function Chapters() {
   return (
-    <section id="inside" className="bg-ivory pb-20 sm:pb-28">
+    <section id="inside" className="bg-paper pb-20 sm:pb-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="border-t border-border pt-20 sm:pt-28">
           <SectionHeading
@@ -271,7 +271,7 @@ const STEPS: { title: string; text: string; icon: LucideIcon }[] = [
 
 export function Framework() {
   return (
-    <section className="bg-ivory py-20 sm:py-28">
+    <section className="bg-paper py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
           eyebrow="The Creator Growth Framework"
@@ -314,7 +314,7 @@ const DAYS = [
 
 export function ContentPlan() {
   return (
-    <section className="bg-blush py-20 sm:py-28">
+    <section className="bg-petal py-20 sm:py-28">
       <div className="mx-auto max-w-4xl px-5 sm:px-8">
         <SectionHeading
           eyebrow="The Seven-Day Content Plan"
@@ -359,7 +359,7 @@ const AUDIENCE = [
 
 export function Audience() {
   return (
-    <section className="bg-ivory py-20 sm:py-28">
+    <section className="bg-paper py-20 sm:py-28">
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20">
         <img
           src={creatorAsset.url}
@@ -407,21 +407,52 @@ const INCLUDED = [
 
 export function BuySection({ onBuy }: BuyProps) {
   return (
-    <section id="buy" className="bg-blush py-20 sm:py-28">
-      <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:gap-16">
-        <img
-          src={bookAsset.url}
-          alt="The Creator Growth Playbook hardcover workbook mockup"
-          width={1024}
-          height={1024}
-          fetchPriority="high"
-          className="mx-auto aspect-square w-full max-w-lg rounded-[2rem] object-cover"
-        />
-        <div className="rounded-[2rem] bg-ivory p-7 shadow-soft sm:p-10">
+    <section id="buy" className="relative isolate overflow-hidden bg-opening pt-16 pb-28 sm:pt-24 sm:pb-36">
+      <div aria-hidden className="absolute inset-0 -z-10 bg-grid-fade" />
+      <div
+        aria-hidden
+        className="absolute -left-40 top-10 -z-10 size-[34rem] rounded-full border border-ivory/10"
+      />
+      <div
+        aria-hidden
+        className="absolute -left-24 top-28 -z-10 size-[26rem] rounded-full border border-dusty-rose/20"
+      />
+      <Sparkles aria-hidden className="absolute right-[8%] top-10 -z-10 size-6 text-dusty-rose/60" />
+      <Sparkles aria-hidden className="absolute bottom-40 left-[46%] -z-10 size-4 text-pale-pink/50" />
+
+      <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-2 lg:gap-16">
+        <div className="relative mx-auto w-full max-w-md animate-in fade-in slide-in-from-bottom-8 duration-700">
+          <div
+            aria-hidden
+            className="absolute inset-0 translate-x-4 translate-y-4 rounded-t-[14rem] rounded-b-[2rem] border border-dusty-rose/50"
+          />
+          <img
+            src={bookAsset.url}
+            alt="The Creator Growth Playbook hardcover workbook mockup"
+            width={1024}
+            height={1024}
+            fetchPriority="high"
+            className="animate-float-soft relative aspect-[4/5] w-full rounded-t-[14rem] rounded-b-[2rem] object-cover shadow-paper ring-1 ring-ivory/20"
+          />
+          <div className="absolute -right-2 top-6 grid size-28 place-items-center rounded-full bg-ivory shadow-paper sm:-right-8 sm:size-32">
+            <svg aria-hidden viewBox="0 0 100 100" className="animate-spin-slow absolute inset-0 size-full">
+              <defs>
+                <path id="seal-ring" d="M50,50 m-39,0 a39,39 0 1,1 78,0 a39,39 0 1,1 -78,0" />
+              </defs>
+              <text className="fill-burgundy text-[8.4px] font-semibold uppercase tracking-[0.2em]">
+                <textPath href="#seal-ring">Digital PDF workbook • Seven chapters •</textPath>
+              </text>
+            </svg>
+            <span aria-hidden className="font-display text-3xl font-semibold text-wine sm:text-4xl">
+              {formatPrice()}
+            </span>
+          </div>
+        </div>
+        <div className="rounded-[2rem] bg-ivory p-7 shadow-paper ring-1 ring-ivory/40 animate-in fade-in slide-in-from-bottom-8 duration-1000 sm:p-10">
           <p className="eyebrow">The Workbook</p>
-          <h2 className="display mt-3 text-4xl uppercase tracking-wide sm:text-[2.75rem]">
+          <h1 className="display mt-3 text-4xl uppercase tracking-wide sm:text-[2.75rem]">
             {PRODUCT.name}
-          </h2>
+          </h1>
           <p className="mt-3 font-display text-xl italic text-burgundy">{PRODUCT.subtitle}.</p>
 
           <ul className="mt-7 grid gap-x-6 gap-y-2.5 sm:grid-cols-2">
@@ -462,13 +493,21 @@ export function BuySection({ onBuy }: BuyProps) {
           </p>
         </div>
       </div>
+      <svg
+        aria-hidden
+        viewBox="0 0 1440 90"
+        preserveAspectRatio="none"
+        className="absolute inset-x-0 bottom-0 h-12 w-full text-blush sm:h-20"
+      >
+        <path fill="currentColor" d="M0,60 C240,110 480,0 720,36 C960,72 1200,96 1440,30 L1440,90 L0,90 Z" />
+      </svg>
     </section>
   );
 }
 
 export function About() {
   return (
-    <section id="about" className="bg-ivory py-20 sm:py-28">
+    <section id="about" className="bg-paper py-20 sm:py-28">
       <div className="mx-auto max-w-3xl px-5 text-center sm:px-8">
         <p className="eyebrow">About</p>
         <p className="mt-5 font-display text-3xl font-semibold text-burgundy sm:text-4xl">
@@ -518,7 +557,7 @@ const FAQS = [
 
 export function Faq() {
   return (
-    <section id="faq" className="bg-blush py-20 sm:py-28">
+    <section id="faq" className="bg-petal py-20 sm:py-28">
       <div className="mx-auto max-w-3xl px-5 sm:px-8">
         <SectionHeading eyebrow="FAQ" title="Questions, Answered" />
         <Accordion type="single" collapsible className="mt-12 rounded-2xl bg-ivory px-6 shadow-soft sm:px-9">
