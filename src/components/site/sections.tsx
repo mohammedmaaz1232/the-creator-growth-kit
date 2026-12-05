@@ -103,7 +103,7 @@ export function Hero({ onBuy }: BuyProps) {
             alt="The Creator Growth Playbook workbook standing on a desk beside open planner pages, a smartphone on a tripod and pink flowers"
             width={1152}
             height={1440}
-            fetchPriority="high"
+            loading="lazy"
             className="relative aspect-[4/5] w-full rounded-[2rem] object-cover shadow-paper"
           />
           <div className="absolute -bottom-5 left-4 rounded-2xl bg-ivory px-5 py-4 shadow-soft sm:-left-6">
@@ -414,7 +414,7 @@ export function BuySection({ onBuy }: BuyProps) {
           alt="The Creator Growth Playbook hardcover workbook mockup"
           width={1024}
           height={1024}
-          loading="lazy"
+          fetchPriority="high"
           className="mx-auto aspect-square w-full max-w-lg rounded-[2rem] object-cover"
         />
         <div className="rounded-[2rem] bg-ivory p-7 shadow-soft sm:p-10">

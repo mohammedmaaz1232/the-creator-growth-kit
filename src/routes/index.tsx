@@ -63,8 +63,8 @@ function Index() {
     <div className="min-h-screen bg-background">
       <SiteHeader onBuy={openCheckout} />
       <main>
-        <Hero onBuy={openCheckout} />
         <BuySection onBuy={openCheckout} />
+        <Hero onBuy={openCheckout} />
         <Intro />
         <Chapters />
         <SamplePages />
