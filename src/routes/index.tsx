@@ -72,8 +72,8 @@ function Index() {
         <ContentPlan />
         <Audience />
         <About />
-        <Faq />
         <FinalCta onBuy={openCheckout} />
+        <Faq />
       </main>
       <Footer onInfo={setInfo} />
 
